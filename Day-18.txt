@@ -1,4 +1,4 @@
-Date: 30th July 2025
+Date: 12 July 2025
 📘 Topic: CSS Units – Absolute and Relative Units
 ⏰ Duration: 1 Hour
 
@@ -66,4 +66,5 @@ Today’s lesson deepened my understanding of how to size things responsively. S
 
 🎯 Next Day Goal:
 	•	Explore CSS transitions and animations
+
 	•	Learn how to animate elements like buttons and headings on hover
